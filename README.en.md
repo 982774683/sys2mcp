@@ -1,5 +1,7 @@
 # sys2mcp
 
+[![982774683/sys2mcp MCP server](https://glama.ai/mcp/servers/982774683/sys2mcp/badges/score.svg)](https://glama.ai/mcp/servers/982774683/sys2mcp)
+
 I turn your internal systems into production-ready MCP servers — protocol wiring, caching and an acceptance gate delivered in one go, from $15.
 
 <!-- demo GIF: record with real data before adding -->

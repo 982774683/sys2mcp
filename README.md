@@ -1,5 +1,7 @@
 # sys2mcp
 
+[![982774683/sys2mcp MCP server](https://glama.ai/mcp/servers/982774683/sys2mcp/badges/score.svg)](https://glama.ai/mcp/servers/982774683/sys2mcp)
+
 我帮你把内部系统封装成可上线的 MCP server：从协议接入、缓存到验收门禁一次交齐，¥99 起步。
 
 <!-- 演示 GIF 录制后补充（红线：真数据真操作） -->
