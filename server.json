@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.982774683/sys2mcp",
+  "description": "Freeze your system environment (K8s, Redis, Kafka, DB, Nacos) into read-only MCP servers so AI IDEs can inspect real infrastructure without write access.",
+  "version": "0.1.0",
+  "title": "sys2mcp",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "sys2mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
